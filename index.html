@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ── Navbar ── -->
+    <header>
+        <nav>
+            <h1>My Portfolio</h1>
+
+            <!-- Hamburger button (mobile) -->
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul id="nav-menu">
+                <li><a href="#home"     onclick="closeMenu()">Home</a></li>
+                <li><a href="#about"    onclick="closeMenu()">About</a></li>
+                <li><a href="#skills"   onclick="closeMenu()">Skills</a></li>
+                <li><a href="#projects" onclick="closeMenu()">Project</a></li>
+                <li><a href="#contact"  onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ── Hero ── -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Hi, I'm Subham Sen</h2>
+            <p>Full-Stack Developer | AI Enthusiast | Problem Solver</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- ── About ── -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2>About Me</h2>
+            <div class="about-details">
+                <div class="about-image">
+                    <img src="image.jpg.jpeg" alt="Profile photo">
+                </div>
+                <div class="about-text">
+                    <p>I am a B.Tech student focused on becoming a Full Stack Developer.
+
+I have strong fundamentals in Web Development (HTML, CSS, JavaScript) and problem-solving using Data Structures & Algorithms.
+
+I regularly practice DSA  to improve my logical thinking and coding efficiency.
+
+Technical Skills:
+• Languages: Python, JavaScript,C,Java
+• Web: HTML, CSS, React,
+• Database: SQL
+• Problem Solving: DSA
+
+Currently looking for internship opportunities in Web Development where I can apply my skills and grow.
+
+Let’s connect..</p>
+                    <p>My expertise includes:</p>
+                    <ul>
+                        <li> Relevant Coursework: Data Structures, Algorithms, Database Management Systems.</li>
+                        <li>Actively practicing problem-solving on LeetCode .</li>
+                        <li> Building web development projects using JavaScript, Python, and SQL .</li>
+                        <li>Focused on full stack development and backend fundamentals</li>
+                    </ul>
+                    <p>Learning and building projects in web development (HTML, CSS, JavaScript).  
+Solving DSA problems regularly on GFG platform.Working on improving problem-solving and coding skills.</p>
+                    <a href="#contact" class="btn-dark">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Skills ── -->
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card"><h3>HTML5</h3></div>
+            <div class="skill-card"><h3>JavaScript</h3></div>
+            <div class="skill-card"><h3>React</h3></div>
+            <div class="skill-card"><h3>Python</h3></div>
+            <div class="skill-card"><h3>Java</h3></div>
+            <div class="skill-card"><h3>Node.js</h3></div>
+            <div class="skill-card"><h3>CSS</h3></div>
+            <div class="skill-card"><h3>DSA</h3></div>
+            <div class="skill-card"><h3>SQL</h3></div>
+            <div class="skill-card"><h3>Git</h3></div>
+            <div class="skill-card"><h3>MongoDB</h3></div>
+             <div class="skill-card"><h3>Bootstrap</h3></div>
+            
+        </div>
+    </section>
+
+    <!-- ── Projects ── -->
+    <section id="projects" class="projects">
+        <div class="projects-inner">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="/ecommerce.jpeg" alt="Project 1">
+                    <h3>E-Commerce Website</h3>
+                    <p>Built an e-commerce interface using HTML,CSS and JavaScript.Developed product listing and interactive UI components.</p>
+                    <a href="#" class="btn-dark">View Project</a>
+                </div>
+                <div class="project-card">
+                    <img src="/student.jpeg" alt="Project 2">
+                    <h3>Student Record System </h3>
+                    <p>Created a system using Data Structures and OOP concepts.Implemented efficient data storage using Linked Lists.</p>
+                    <a href="#" class="btn-dark">View Project</a>
+                </div>
+                <div class="project-card">
+                    <img src="/subham.jpeg" alt="Project 3">
+                    <h3>Portfolio Website</h3>
+                    <p>A responsive personal portfolio showcasing projects and skills using HTML and CSS .</p>
+                    <a href="#" class="btn-dark">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Contact ── -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <div class="contact-content">
+            <p>If you'd like to collaborate or have any questions, feel free to reach out!</p>
+            <form>
+                <input id="name"  name="name"  type="text"  placeholder="Your Name"    required>
+                <input id="email" name="email" type="email" placeholder="Your Email"   required>
+                <textarea name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn-dark">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ── Footer ── -->
+    <footer>
+        <p>&copy; 2026 Code with Technics. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="https://github.com/subham7718" target="_blank">GitHub</a>
+            <a href="www.linkedin.com/in/
+subham-sen-337684370" target="_blank">LinkedIn</a>
+            <a href="https://www.facebook.com/share/1Dx11JZLG8/" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/scriptxsubham?igsh=MWRyNmZja2J6eTd2MQ==" target="_blank">Instagram</a>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu   = document.getElementById('nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            const isOpen = navMenu.classList.toggle('open');
+            hamburger.setAttribute('aria-expanded', isOpen);
+        });
+
+        function closeMenu() {
+            navMenu.classList.remove('open');
+            hamburger.setAttribute('aria-expanded', 'false');
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
+                closeMenu();
+            }
+        });
+    </script>
+
+</body>
+</html>
